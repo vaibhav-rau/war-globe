@@ -1,0 +1,35 @@
+name: Update war data
+on:
+  schedule:
+    - cron: "4,19,34,49 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["*.mjs", "package.json", ".github/workflows/update.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: data
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - name: Load the last data set
+        run: git clone --depth 1 --branch data "https://github.com/${GITHUB_REPOSITORY}.git" data || mkdir -p data
+      - run: node collect.mjs
+        env:
+          AISSTREAM_KEY: ${{ secrets.AISSTREAM_KEY }}
+      - name: Publish to the data branch (one commit, no history)
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd data && rm -rf .git && git init -q -b data && git add -A
+          git -c user.name=war-globe-bot -c user.email=actions@users.noreply.github.com commit -qm "data $(date -u +%FT%RZ)"
+          git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" data

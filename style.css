@@ -15,7 +15,7 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{out
 .pop{top:54px;right:12px;width:330px;max-height:calc(100dvh - 150px);overflow:auto;padding:12px 16px;z-index:6}
 .pop h2,#file h3{font:700 18px/1.1 var(--h);margin:14px 0 6px}.pop h2:first-child{margin-top:0}
 .pop label{display:grid;grid-template-columns:18px 14px 1fr;gap:9px;align-items:start;padding:5px 0;cursor:pointer}.pop label input{margin:3px 0 0;accent-color:var(--hot)}.pop label i{width:12px;height:12px;margin-top:5px;display:block;background:var(--c)}.pop label small,.src small{display:block;color:var(--dim);font-size:12.5px;line-height:1.35}
-.src{padding:7px 0;border-top:1px solid var(--line)}.src.bad b::after{content:" (feed down, showing last good copy)";color:var(--sea);font-weight:400}.pop a,#file a,.maplibregl-popup a{color:var(--air)}
+.src{padding:7px 0;border-top:1px solid var(--line)}.src.bad b::after{content:" (feed down, showing last good copy)";color:var(--sea);font-weight:400}.src.none b::after{content:" (feed unavailable right now)";color:var(--sea);font-weight:400}.pop a,#file a,.maplibregl-popup a{color:var(--air)}
 #file{right:12px;top:54px;bottom:92px;width:372px;overflow:auto;padding:18px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
 #file .x{position:absolute;right:10px;top:10px;background:none;border:1px solid var(--line);width:32px;height:32px;font-size:18px;line-height:1}
 #file h2{font:700 32px/.98 var(--h);margin:0 40px 4px 0;text-wrap:balance}.tier{color:var(--c);font-weight:600}#file p{margin:10px 0}.sides{margin:0;padding:0;list-style:none}.sides li{padding:3px 0;border-top:1px solid #1f2a2f}

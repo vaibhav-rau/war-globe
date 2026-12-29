@@ -4,6 +4,7 @@
 const c=(id,name,lon,lat,zoom,countries,parties,wiki,row,kw,x={})=>({id,name,lon,lat,zoom,countries,parties,wiki,row,kw,...x});
 export default [
 c('ukraine','Russia–Ukraine war',36.6,48.4,5.2,['Ukraine','Russia'],['Ukraine','Russia'],'Russo-Ukrainian war (2022–present)','Russo-Ukrainian war','ukrain|russo-'),
+c('cuba','United States–Cuba conflict',-82.35,23.1,6,['Cuba'],['United States','Cuba'],'2026 United States attack on Cuba','','\\bcuba|havana',{tier:4,since:'2026-12-28'}),
 c('gaza','Gaza war',34.4,31.42,8.6,['Palestine','Israel'],['Israel','Hamas and allied Palestinian factions'],'Gaza war','Arab–Israeli conflict','gaza|west bank|hamas',{shared:1}),
 c('lebanon','Israel–Hezbollah war',35.5,33.35,7.6,['Lebanon','Israel'],['Israel','Hezbollah'],'2026 Lebanon war','Arab–Israeli conflict','lebanon|hezbollah|lebanese',{shared:1}),
 c('iran','Iran war and Hormuz crisis',53.5,28.6,4.6,['Iran','Israel','Bahrain','Qatar','Kuwait','United Arab Emirates'],['United States, Israel and Gulf partners','Iran and allied groups'],'2026 Iran war','Terrorism in Iran','\\biran|hormuz',{shared:1}),

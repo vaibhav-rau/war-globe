@@ -12,5 +12,5 @@ export default [
 {id:'lebanon',title:'Lebanese insurgency',label:'Lebanon',countries:['Lebanon'],f:{grey:['Lebanese government',G],red:['Hezbollah and allies',Y],blue:['Israel',B],purple:['Local forces',P],darkred:['Syria',T]}},
 {id:'palestine',title:'Israeli-Palestinian conflict',label:'Gaza and West Bank',countries:['Palestine'],f:{blue:['Israel',B],lime:['Palestinian Authority',L],limeloc:['Hamas',Y],red:['Hezbollah',O],purple:['Lebanese locals',P],grey:['Lebanese army',G],darkred:['Syria',T],teal:['Jordan',T],yellow:['Popular Forces (Gaza)',M]}},
 {id:'car',title:'Central African Republic Civil War',label:'Central African Republic',countries:['Central African Rep.'],f:{red:['Government, Wagner and MINUSCA',G],lime:['UPC',R],cyan:['PRNC',T],green:['FPRC',L],grey:['MPC',J],yellow:['Anti-balaka',Y],blue:['3R',P],black:['Lord\'s Resistance Army',J]}},
-{id:'ukrbases',title:'Russo-Ukrainian war',label:'Ukraine',countries:[],f:{blue:['Ukraine',G],red:['Russia',R]}},
+{id:'ukraine',title:'Russo-Ukrainian war',also:['Module:Russo-Ukrainian war overview map'],label:'Ukraine',countries:['Ukraine'],f:{blue:['Ukraine',G],red:['Russia',R]}},
 ];

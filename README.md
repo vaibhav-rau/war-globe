@@ -16,7 +16,7 @@ A GitHub Action runs `collect.mjs` about every 15 minutes, gathers the feeds bel
 | News detections, last 48 hours | GDELT | 15 minutes |
 | Strikes in the Iran war | Institute for the Study of War and Critical Threats Project, loaded live from their public map | When they publish |
 | Military aircraft | adsb.lol | 15 minutes, projected forward for up to 15 more |
-| US Navy ships | USNI News fleet tracker | Weekly |
+| US Navy ships | USNI News fleet tracker | Weekly, sometimes a week or two behind because the site blocks automated reading. `fleet-baseline.json` can be updated by hand |
 | Ships through 10 straits and canals | IMF PortWatch | About a week behind |
 | Baltic ships | Fintraffic Digitraffic | 1 minute |
 | Heat near fighting | NASA FIRMS | 2 hours |
